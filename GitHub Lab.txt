@@ -1,0 +1,13 @@
+step 1 
+
+install git on your computer 
+https://git-scm.com/install/windows
+select download for windows
+
+
+step 2 
+create an account on GitHub
+
+step3 
+
+create a new folder and initialize git in that folder
